@@ -34,7 +34,7 @@ for (const name of ["MONGO_URI", "JWT_SECRET"]) {
 
 const app = express();
 const server = http.createServer(app);
-const clientUrl = process.env.CLIENT_URL || "http://localhost:5173";
+const clientUrl = process.env.CLIENT_URL || "http://localhost:5000";
 
 // ---------- Security middleware ----------
 app.use(helmet());
